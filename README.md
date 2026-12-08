@@ -2,6 +2,17 @@
 
 A content-free skeleton for a knowledge vault that models a master's program as **terms → courses → two parallel ventures**, linked through shared concepts. Built for Obsidian + GitHub.
 
+## Create your own copy (fastest)
+Windows, in **Command Prompt**:
+```
+curl -fsSL -o "%TEMP%\create-vault.bat" https://raw.githubusercontent.com/tsdigital/vault-template/main/setup/create-vault.bat && "%TEMP%\create-vault.bat"
+```
+Mac, in **Terminal**:
+```
+bash <(curl -fsSL https://raw.githubusercontent.com/tsdigital/vault-template/main/setup/create-vault.sh)
+```
+The script asks where to keep your vault and what to call it, then creates your private copy on GitHub and downloads it. Needs Git and the GitHub CLI installed.
+
 ## Use it
 1. Copy this folder into your local Git repo (or unzip it there and commit).
 2. In Obsidian: **Open folder as vault**.
