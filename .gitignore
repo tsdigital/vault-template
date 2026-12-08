@@ -1,0 +1,17 @@
+# Obsidian per-device state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large media - keep originals outside the repo
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.zip
