@@ -9,6 +9,18 @@ A content-free skeleton for a knowledge vault that models a master's program as 
 4. Open `00-Start Here.md`.
 5. Replace every `{{placeholder}}` and note marked **EXAMPLE**. Rename `Team Venture` / `Solo Venture` folders to your venture names (Obsidian updates links when you rename inside the app).
 
+## Personalize it with Claude
+The `vault-setup` skill asks about your program, terms, courses and ventures, then renames the placeholder folders, fills in your notes and fixes every link for you.
+- **Claude Code:** open a terminal in this folder, run `claude`, then type `/vault-setup`.
+- **Claude desktop app:** upload `vault-setup.zip` under **Customize → Skills**, connect this folder to a task, and say "Set up my vault".
+
+The skill lives in `.claude/skills/vault-setup/SKILL.md`.
+
+## Turn your inbox into notes
+Drop raw material into `00-Inbox`, then ask Claude to process it. The `process-inbox` skill follows the rules in `CLAUDE.md`.
+- **Claude Code:** run `claude` in this folder, then type `/process-inbox`.
+- **Claude desktop app:** upload `process-inbox.zip` under **Customize → Skills**, connect this folder, and say "Process my inbox".
+
 ## Nightly atomizing (optional)
 Drop raw material (transcripts `.txt`/`.vtt`/`.md`, readings and papers as `.pdf`, Word `.docx`) into `00-Inbox`. Every night a GitHub Action runs Claude on it, creates linked notes following `CLAUDE.md`, moves the originals to `00-Inbox/Processed`, and logs what it made in `00-Inbox/Processed/_log.md`. Obsidian pulls the new notes the next time it opens.
 

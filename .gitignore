@@ -15,3 +15,5 @@ desktop.ini
 *.m4a
 *.mp3
 *.zip
+!vault-setup.zip
+!process-inbox.zip
