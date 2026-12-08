@@ -9,6 +9,15 @@ A content-free skeleton for a knowledge vault that models a master's program as 
 4. Open `00-Start Here.md`.
 5. Replace every `{{placeholder}}` and note marked **EXAMPLE**. Rename `Team Venture` / `Solo Venture` folders to your venture names (Obsidian updates links when you rename inside the app).
 
+## Nightly atomizing (optional)
+Drop raw material (transcripts `.txt`/`.vtt`/`.md`, readings and papers as `.pdf`, Word `.docx`) into `00-Inbox`. Every night a GitHub Action runs Claude on it, creates linked notes following `CLAUDE.md`, moves the originals to `00-Inbox/Processed`, and logs what it made in `00-Inbox/Processed/_log.md`. Obsidian pulls the new notes the next time it opens.
+
+To turn it on, add one repository secret (**Settings → Secrets and variables → Actions → New repository secret**):
+- `ANTHROPIC_API_KEY` — a Claude API key from platform.claude.com (pay per use), **or**
+- `CLAUDE_CODE_OAUTH_TOKEN` — a token for your Claude Pro/Max/Team plan, made by running `claude setup-token`
+
+Test it any time: **Actions → Nightly Atomize → Run workflow**. Without a secret, the workflow simply fails and nothing changes. The rules Claude follows are in `CLAUDE.md`; edit them to suit you.
+
 ## How notes connect
 - **Term** → lists its **Courses**
 - **Course** → links the **Concepts** it taught and the venture work it fed
