@@ -1,0 +1,28 @@
+Team meeting - ShiftMeal
+Date: 2026-10-02
+Attendees: Alex Rivera, Jordan Kim (finance), Priya Shah (ops), Marcus Webb (tech)
+
+Updates
+- 12 interviews done (9 nurses, 3 charge nurses). Pattern: nurses feel the
+  pain; charge nurses organize and get stuck paying.
+- Jordan: food cost + delivery puts us at about $8.50 per meal at 20 meals
+  per night.
+
+Discussion
+- Individual app orders vs. a unit-level standing order. Unit orders cut
+  delivery cost and match how units already pool money for coffee.
+- Charge nurse as buyer means we need individual payment so they don't
+  front the money (from the Sam interview).
+
+Decisions
+- DECIDED: Pivot from individual orders to unit-level standing orders, with
+  each nurse paying for their own meal.
+- DECIDED: Target price $12 per meal for the pilot.
+- DECIDED: Pilot with Sam's med-surg unit, two nights a week, starting
+  2026-10-20.
+
+Action items
+- Alex: ask Sam for intros to two more charge nurses
+- Jordan: model margin at 10, 20 and 30 meals per night
+- Marcus: mock up the ordering and split-payment flow
+- Priya: find a kitchen partner open until 2 a.m.

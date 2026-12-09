@@ -1,0 +1,42 @@
+New Venture Creation - Session 4: Customer Discovery
+Date: 2026-09-12
+Instructor: Prof. Morgan Lee
+(Auto-generated transcript, lightly cleaned up)
+
+PROF. LEE: Okay, let's start. Last week you wrote down your venture idea in one
+sentence. This week we try to prove ourselves wrong. That's customer discovery.
+
+The core idea, from Steve Blank: there are no facts inside the building. Your
+assumptions about the customer are hypotheses until you test them outside.
+
+Three things I want you to leave with tonight.
+
+One: interview for problems, not for your solution. If you pitch, people are
+polite and tell you it's great. Ask them to walk you through the last time they
+had the problem. What did they do? What did it cost them? Past behavior beats
+future promises.
+
+Two: separate the user from the buyer. The person who feels the pain is not
+always the person who signs the check. In B2B and in institutions like
+hospitals and schools, they are almost never the same person.
+
+Three: listen for workarounds. If someone has built a clumsy workaround - a
+spreadsheet, a group text, a shared coffee fund - the problem is real enough
+that they're already spending effort on it. No workaround usually means no
+real pain.
+
+STUDENT (Priya): How many interviews is enough?
+
+PROF. LEE: Until you stop being surprised. For most teams that's somewhere
+between 15 and 30 per segment. If interview 12 tells you something new, keep
+going.
+
+STUDENT (Marcus): What if they say they'd pay, but we're not sure they would?
+
+PROF. LEE: Good question. Treat "I would pay" as weak evidence. Look for
+commitment: a pre-order, a letter of intent, an introduction to the buyer, time
+on their calendar. Commitment is the currency of discovery.
+
+For next week: ten problem interviews per team, logged in your interview
+template, with one insight you didn't expect. And identify who the buyer is,
+separately from the user.
